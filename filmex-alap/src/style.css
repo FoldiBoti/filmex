@@ -1,0 +1,19 @@
+:root{--hatter:#090d14;--felulet:#111925;--felulet2:#182233;--vonal:#263346;--szoveg:#e6ebf2;--halk:#8b99ad;--acel:#5f87b5;--arany:#ff9a3c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Arial,sans-serif;background:var(--hatter);color:var(--szoveg)}
+main{max-width:900px;margin:0 auto;padding:20px}
+.fejlec{padding:20px;background:#0f1622;border-bottom:1px solid var(--vonal)}
+.logo{font-size:2rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase}
+.menu ul{list-style:none;display:flex;gap:30px;margin-top:10px}
+.menu a{color:var(--halk);text-decoration:none;text-transform:uppercase;letter-spacing:.08em;font-weight:600;padding-bottom:4px;border-bottom:2px solid transparent}
+.menu a:hover{color:var(--szoveg)}
+.menu a[aria-current]{color:var(--szoveg);border-bottom-color:var(--arany)}
+.cim{margin:24px 0 14px;border-left:3px solid var(--arany);padding-left:12px;text-transform:uppercase}
+.filmek{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.film-kartya{display:flex;gap:14px;align-items:center;background:var(--felulet);border:1px solid var(--vonal);border-radius:8px;padding:10px 14px}
+.mini{width:80px;height:100px;border-radius:8px;flex-shrink:0}
+.film-kartya p{color:var(--halk);font-size:.9rem}
+.csillag-input button{background:none;border:0;font-size:1.6rem;color:#3a475a;cursor:pointer}
+.csillag-input button.be{color:var(--arany)}
+input{font:inherit;color:var(--szoveg);padding:9px 12px;border:1px solid var(--vonal);border-radius:6px;background:var(--felulet);width:100%;max-width:400px}
+@media(max-width:700px){.filmek{grid-template-columns:1fr}}
